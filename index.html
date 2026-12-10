@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RuKyTech — Estudio creativo de tecnología</title>
+  <meta name="description" content="RuKyTech es un estudio independiente de tecnología creativa. Investigamos, diseñamos y construimos productos digitales propios. Conoce A Ciegas, nuestro primer producto." />
+  <meta name="author" content="RuKyTech" />
+  <meta name="robots" content="index, follow" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#11141b" media="(prefers-color-scheme: dark)" />
+
+  <!-- Canónica: URL pública en GitHub Pages. -->
+  <link rel="canonical" href="https://rukystudio.github.io/rukytech/" />
+
+  <!-- Open Graph / redes -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RuKyTech" />
+  <meta property="og:title" content="RuKyTech — Estudio creativo de tecnología" />
+  <meta property="og:description" content="Investigamos, diseñamos y construimos productos digitales propios. Conoce A Ciegas, nuestro primer producto." />
+  <meta property="og:url" content="https://rukystudio.github.io/rukytech/" />
+  <meta property="og:image" content="https://rukystudio.github.io/rukytech/assets/brand/png/rukytech_horizontal_claro.png" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@RuKyTech" />
+  <meta name="twitter:title" content="RuKyTech — Estudio creativo de tecnología" />
+  <meta name="twitter:description" content="Investigamos, diseñamos y construimos productos digitales propios. Conoce A Ciegas." />
+  <meta name="twitter:image" content="https://rukystudio.github.io/rukytech/assets/brand/png/rukytech_horizontal_claro.png" />
+
+  <!-- Favicon del kit de marca (vector + respaldos PNG). -->
+  <link rel="icon" type="image/svg+xml" href="assets/brand/svg/rukytech_favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/png/rukytech_favicon_32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/png/rukytech_favicon_16.png" />
+  <link rel="apple-touch-icon" href="assets/brand/png/rukytech_icono-app_claro.png" />
+
+  <!-- Fuentes autohospedadas -->
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="assets/index.css" />
+
+  <!-- Aplicar tema ANTES de pintar (evita flash). -->
+  <script>
+    (function () {
+      try {
+        var k = "rukytech-theme";
+        var s = localStorage.getItem(k);
+        var t = (s === "light" || s === "dark")
+          ? s
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <!-- JSON-LD: organización provisional, sin datos no confirmados. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RuKyTech",
+    "description": "Estudio independiente de tecnología creativa que investiga, diseña y construye productos digitales propios.",
+    "slogan": "Ideas into digital experiences.",
+    "url": "https://rukystudio.github.io/rukytech/",
+    "logo": "https://rukystudio.github.io/rukytech/assets/brand/png/rukytech_horizontal_claro.png",
+    "email": "ruky753456@gmail.com",
+    "addressCountry": "EC",
+    "areaServed": "Latinoamérica",
+    "sameAs": [
+      "https://www.facebook.com/profile.php?id=61597371534133",
+      "https://x.com/RuKyTech"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <svg class="visual-filters" aria-hidden="true" focusable="false"><filter id="painterly-warp" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".035 .12" numOctaves="2" seed="17" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+  <canvas class="cosmos-backdrop" data-cosmos aria-hidden="true"></canvas>
+  <div class="starfield starfield-global" aria-hidden="true"></div>
+  <canvas class="ink-trail ink-trail-global" data-ink-trail aria-hidden="true"></canvas>
+  <span class="brush-cursor" data-brush-cursor aria-hidden="true"></span>
+  <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+
+  <a class="skip-link btn btn-primary" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container-page header-inner">
+      <a class="brand" href="#inicio" aria-label="RuKyTech, inicio">
+        <img class="brand-logo brand-logo-light" src="assets/brand/svg/rukytech_horizontal_claro.svg" alt="" width="4170" height="897" />
+        <img class="brand-logo brand-logo-dark" src="assets/brand/svg/rukytech_horizontal_oscuro.svg" alt="" width="4170" height="897" aria-hidden="true" />
+      </a>
+
+      <nav class="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#hacemos">Qué hacemos</a></li>
+          <li><a href="#producto">Producto</a></li>
+          <li><a href="#estudio">Estudio</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Cambiar a modo oscuro" title="Cambiar a modo oscuro">
+        <span data-theme-icon aria-hidden="true">☾</span>
+        <span class="theme-toggle-text" data-theme-label>Modo oscuro</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ===================== HERO ===================== -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="hero-wash" aria-hidden="true"></div>
+      <div class="container-page hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Un estudio pequeño · órbita propia</p>
+          <h1 id="hero-title">Ideas propias.<br /> Mundos por <span class="mark">explorar.<svg class="mark-stroke" viewBox="0 0 240 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C46 5 98 5 138 10s64 5 98-2" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="1" /></svg></span></h1>
+          <p class="hero-lead">
+            Desde Ecuador trazamos rutas entre una pregunta y un producto digital.
+            Exploramos sin mapa; construimos con intención.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#producto" data-magnetic="10">Ver el producto</a>
+            <a class="btn" href="#contacto">Escríbenos</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="hero-emblem" data-tilt data-tilt-max="4" data-scroll-parallax="0.04" aria-hidden="true">
+            <span class="emblem-halo"></span>
+            <svg class="emblem-orbits" viewBox="0 0 600 600" focusable="false">
+              <ellipse class="planet-ring" cx="300" cy="300" rx="252" ry="148" transform="rotate(-18 300 300)" />
+              <circle class="orbit-moon" cx="539" cy="222" r="9" />
+            </svg>
+            <div class="emblem-ring"></div>
+            <div class="emblem-core">
+              <img src="assets/brand/svg/rukytech_simbolo_oscuro.svg" alt="" width="1273" height="897" loading="eager" decoding="async" />
+            </div>
+          </div>
+
+          <ol class="hero-process" aria-label="Etapas del proceso">
+            <li><span class="process-dot" aria-hidden="true"></span><span class="process-label">Idea</span></li>
+            <li><span class="process-dot" aria-hidden="true"></span><span class="process-label">Diseño</span></li>
+            <li><span class="process-dot" aria-hidden="true"></span><span class="process-label">Código</span></li>
+            <li class="is-product"><span class="process-dot" aria-hidden="true"></span><span class="process-label">Producto</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#hacemos">
+        <span>Sigue bajando</span>
+        <svg viewBox="0 0 40 54" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 4c-5 8 6 13 0 21s5 12 0 20" />
+          <path d="m11 38 9 10 9-10" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- ===================== TICKER ===================== -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Diseñamos</span><span class="ticker-dot"></span>
+          <span>Experimentamos</span><span class="ticker-dot"></span>
+          <span>Construimos</span><span class="ticker-dot"></span>
+          <span>Lanzamos</span><span class="ticker-dot"></span>
+          <span>Aprendemos</span><span class="ticker-dot"></span>
+        </div>
+        <div class="ticker-group">
+          <span>Diseñamos</span><span class="ticker-dot"></span>
+          <span>Experimentamos</span><span class="ticker-dot"></span>
+          <span>Construimos</span><span class="ticker-dot"></span>
+          <span>Lanzamos</span><span class="ticker-dot"></span>
+          <span>Aprendemos</span><span class="ticker-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== QUÉ HACEMOS ===================== -->
+    <section id="hacemos" class="section" aria-labelledby="hacemos-title">
+      <div class="container-page">
+        <div class="section-head reveal">
+          <p class="eyebrow">Qué hacemos</p>
+          <h2 id="hacemos-title">Ideas que terminan en algo que puedes usar.</h2>
+          <p class="section-lead">
+            No hacemos webs genéricas ni prometemos de todo. Exploramos una idea,
+            la diseñamos con cuidado, la programamos y la ponemos a prueba.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card reveal" data-tilt data-tilt-max="6" data-spotlight>
+            <span class="craft-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m15.5 15.5 5 5" />
+                <path d="M7.5 10.5c1.5-2 4.5-2 6 0" />
+              </svg>
+            </span>
+            <span class="craft-num" aria-hidden="true">01</span>
+            <h3>Investigamos</h3>
+            <p>Buscamos problemas reales y oportunidades que valgan la pena antes de escribir una línea de código.</p>
+          </article>
+
+          <article class="craft-card reveal" data-tilt data-tilt-max="6" data-spotlight>
+            <span class="craft-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 20l3.6-.8L19.2 7.6a2.2 2.2 0 0 0-3.1-3.1L4.5 16.1 4 20Z" />
+                <path d="m14.5 6.2 3.3 3.3" />
+              </svg>
+            </span>
+            <span class="craft-num" aria-hidden="true">02</span>
+            <h3>Diseñamos y construimos</h3>
+            <p>Interfaces claras, código sólido y detalles con carácter. Todo sale del mismo taller.</p>
+          </article>
+
+          <article class="craft-card reveal" data-tilt data-tilt-max="6" data-spotlight>
+            <span class="craft-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 3 3.8 10.6l5.6 2.2L11.6 19 21 3Z" />
+                <path d="m9.4 12.8 4.9-5.1" />
+              </svg>
+            </span>
+            <span class="craft-num" aria-hidden="true">03</span>
+            <h3>Lanzamos y cuidamos</h3>
+            <p>Publicamos, escuchamos, medimos y mejoramos. Un producto no termina cuando sale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTO ===================== -->
+    <section id="producto" class="section section-canvas" aria-labelledby="producto-title">
+      <div class="container-page">
+        <div class="product-panel">
+          <div class="product-copy reveal">
+            <p class="eyebrow">Producto</p>
+            <h2 id="producto-title">A Ciegas</h2>
+            <p class="product-lead">
+              Rankings a ciegas de videojuegos, anime, series, películas y música.
+              Ves un elemento por vez, eliges en qué puesto va y el orden se revela al final.
+              El Puesto&nbsp;1 es tu favorito y no se mueve.
+            </p>
+
+            <ul class="product-facts" aria-label="Características de A Ciegas">
+              <li class="fact">7 puestos</li>
+              <li class="fact">Varias categorías</li>
+              <li class="fact">Para compartir</li>
+            </ul>
+
+            <p class="product-status">
+              <strong>Estado honesto:</strong> hoy es una base funcional para validar la experiencia.
+              Todavía no es un producto lanzado y no tiene métricas de uso.
+            </p>
+
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://www.aciegas.lat/" target="_blank" rel="noopener noreferrer" data-magnetic="8">
+                Abrir A Ciegas
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+                </svg>
+                <span class="sr-only">(abre en una pestaña nueva)</span>
+              </a>
+              <span class="product-maker">Creado por RuKyTech.</span>
+            </div>
+          </div>
+
+          <div class="product-visual reveal" data-scroll-parallax="0.035">
+            <span class="product-sticker" aria-hidden="true">Puesto 1 = favorito</span>
+
+            <figure class="product-shot" data-tilt data-tilt-max="4">
+              <div class="product-shot-bar" aria-hidden="true">
+                <i></i><i></i><i></i>
+                <span>www.aciegas.lat</span>
+              </div>
+              <picture>
+                <source srcset="assets/product/a-ciegas-desktop.webp" type="image/webp" />
+                <img
+                  src="assets/product/a-ciegas-desktop.png"
+                  alt="Captura de la portada de A Ciegas: rankings a ciegas con siete puestos, cinco categorías y el reto del día."
+                  width="2160"
+                  height="1350"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption class="product-shot-caption">
+                <span>Captura real del producto</span>
+                <b>A Ciegas · Beta</b>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ESTUDIO ===================== -->
+    <section id="estudio" class="manifesto" aria-labelledby="estudio-title">
+      <div class="container-page">
+        <div class="manifesto-top reveal" data-scroll-parallax="0.025">
+          <div>
+            <p class="eyebrow">El estudio</p>
+            <h2 id="estudio-title">Pequeño por diseño.<br /> Curioso por naturaleza.</h2>
+          </div>
+          <div class="manifesto-side">
+            <p class="manifesto-statement">Tecnología con tinta, no con plantilla.</p>
+            <p class="manifesto-copy">
+              Somos un estudio independiente: ideas propias, ritmo propio y la libertad
+              de probar cosas que no caben en un servicio genérico. Trabajamos en una
+              órbita pequeña, cerca de cada detalle.
+            </p>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <h3>Intención</h3>
+            <p>Cada producto empieza con una pregunta, no con una tendencia.</p>
+          </article>
+          <article class="principle reveal">
+            <h3>Criterio</h3>
+            <p>Menos ruido, mejor ejecución. Lo simple, bien hecho.</p>
+          </article>
+          <article class="principle reveal">
+            <h3>Independencia</h3>
+            <p>Ideas propias y decisiones propias. Sin ataduras de agencia.</p>
+          </article>
+        </div>
+
+        <aside class="taller-note reveal" aria-label="En el taller" data-tilt data-tilt-max="3">
+          <span class="badge">En el taller</span>
+          <p>
+            Prototipos, bocetos y experimentos aparecerán aquí cuando estén listos.
+            Por ahora no hay notas publicadas.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACTO ===================== -->
+    <section id="contacto" class="contact" aria-labelledby="contacto-title">
+      <div class="container-page contact-inner">
+        <div class="contact-main reveal reveal-left">
+          <p class="eyebrow">Contacto</p>
+          <h2 id="contacto-title">¿Tienes una idea?<br /> <span class="mark">Hagámosla real.</span></h2>
+          <p class="contact-lead">
+            Escríbenos con lo que tienes en mente. Respondemos en español,
+            sin formularios ni compromisos raros.
+          </p>
+          <svg class="contact-arrow" viewBox="0 0 170 90" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8 14c22 44 68 58 136 44" />
+            <path d="m132 45 20 13-16 17" />
+          </svg>
+          <a class="btn btn-primary btn-lg contact-mail" href="mailto:ruky753456@gmail.com" data-magnetic="14">
+            ruky753456@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-side reveal reveal-right">
+          <p class="contact-side-title">También por redes</p>
+          <ul class="social-list">
+            <li>
+              <a class="social-link" href="https://www.facebook.com/profile.php?id=61597371534133" target="_blank" rel="noopener noreferrer">
+                <span>Facebook</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+                </svg>
+                <span class="sr-only">(abre en una pestaña nueva)</span>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://x.com/RuKyTech" target="_blank" rel="noopener noreferrer">
+                <span>X / @RuKyTech</span>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7" /><path d="M8 7h9v9" />
+                </svg>
+                <span class="sr-only">(abre en una pestaña nueva)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+
+    <div class="container-page footer-grid">
+      <div class="footer-brand reveal">
+        <img class="brand-logo brand-logo-light footer-logo" src="assets/brand/svg/rukytech_horizontal_claro.svg" alt="RuKyTech" width="4170" height="897" loading="lazy" />
+        <img class="brand-logo brand-logo-dark footer-logo" src="assets/brand/svg/rukytech_horizontal_oscuro.svg" alt="RuKyTech" width="4170" height="897" loading="lazy" />
+        <p class="footer-tagline">
+          Estudio independiente de tecnología creativa.<br />
+          Ecuador · Latinoamérica
+        </p>
+      </div>
+
+      <nav class="footer-nav reveal" aria-label="Contacto y redes">
+        <h2 class="footer-heading">Contacto</h2>
+        <ul class="footer-list">
+          <li><a href="mailto:ruky753456@gmail.com">ruky753456@gmail.com</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61597371534133" target="_blank" rel="noopener noreferrer">Facebook <span class="sr-only">(abre en una pestaña nueva)</span></a></li>
+          <li><a href="https://x.com/RuKyTech" target="_blank" rel="noopener noreferrer">X / @RuKyTech <span class="sr-only">(abre en una pestaña nueva)</span></a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav reveal" aria-label="Producto">
+        <h2 class="footer-heading">Producto</h2>
+        <ul class="footer-list">
+          <li><a href="https://www.aciegas.lat/" target="_blank" rel="noopener noreferrer">A Ciegas <span class="sr-only">(abre en una pestaña nueva)</span></a></li>
+          <li><span class="muted">Creado por RuKyTech</span></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container-page footer-legal reveal">
+      <p>© 2026 RuKyTech.</p>
+      <p class="muted">
+        Nombre, logotipo, paleta, tipografías y eslogan provisionales. Sin datos inventados.
+        Código bajo licencia MIT.
+      </p>
+    </div>
+  </footer>
+
+  <script src="assets/theme.js" defer></script>
+  <script src="assets/cosmos.js" defer></script>
+</body>
+</html>

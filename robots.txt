@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rukystudio.github.io/rukytech/sitemap.xml
